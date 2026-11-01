@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title description">
-<title id="title">Jing Tai — AI Systems and LLM Agents</title>
-<desc id="description">A blue particle infinity motif accompanying Jing Tai's research interests in efficient inference and LLM agents.</desc>
+<title id="title">Tai Jing — AI Systems and LLM Agents</title>
+<desc id="description">A blue particle infinity motif accompanying Tai Jing's research interests in efficient inference and LLM agents.</desc>
 <defs><linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#135dc4"/><stop offset=".55" stop-color="#112f61"/><stop offset="1" stop-color="#101522"/></linearGradient><radialGradient id="glow"><stop stop-color="#7aafff" stop-opacity=".15"/><stop offset="1" stop-color="#7aafff" stop-opacity="0"/></radialGradient></defs>
 <rect width="1200" height="260" rx="18" fill="url(#back)"/>
 <ellipse cx="900" cy="130" rx="260" ry="150" fill="url(#glow)"/>
@@ -1307,7 +1307,7 @@
 <circle cx="1103.71" cy="105.21" r="0.77" opacity="0.39"/>
 </g><g fill="#f0f6ff" font-family="Inter,Arial,sans-serif">
 <text x="48" y="73" font-size="12" letter-spacing="2" opacity=".75">RESEARCH · CODE · CURIOSITY</text>
-<text x="45" y="143" font-size="53" font-weight="500" letter-spacing="-1">JING TAI</text>
+<text x="45" y="143" font-size="53" font-weight="500" letter-spacing="-1">TAI JING</text>
 <text x="48" y="187" font-size="16" opacity=".9">AI Systems · LLM Agents · Efficient Inference</text>
 <text x="48" y="221" font-size="11" letter-spacing="1" opacity=".65">LEARN. BUILD. KEEP EXPLORING.</text>
 </g></svg>

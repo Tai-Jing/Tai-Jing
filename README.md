@@ -1,6 +1,6 @@
-![Jing Tai — AI Systems, LLM Agents, Efficient Inference](assets/profile-banner.svg)
+![Tai Jing — AI Systems, LLM Agents, Efficient Inference](assets/profile-banner.svg)
 
-# Hi, I'm Jing Tai · 景泰 👋
+# Hi, I'm Tai Jing · 景泰 👋
 
 关注 **模型压缩与高效推理、LLM 智能体、硬件感知优化**，也记录技术学习、论文阅读和读书思考。
 

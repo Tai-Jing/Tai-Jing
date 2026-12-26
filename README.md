@@ -11,7 +11,7 @@
 
 ### About Me
 
-Hi! I'm **Tai Jing (景泰)**, an incoming **M.S. student in Computer Technology at Tsinghua University** (B.S. in Information and Computing Science, Hebei University of Technology — **Rank 1/98, GPA 3.97/4.00**, National Scholarship).
+Hi! I'm **Tai Jing (景泰)**, an incoming **M.S. student in Computer Technology at Tsinghua University**.
 
 My research and engineering focus on **making Large Language Models and Multimodal LLMs faster, leaner, and deployable across heterogeneous hardware** — spanning post-training quantization & structured sparsity, inference engine kernel optimization (`vLLM`, `CUDA/Triton`, **Huawei Ascend 910B NPU**), post-training distillation, and leak-free large-scale evaluation pipelines.
 
@@ -50,4 +50,3 @@ My research and engineering focus on **making Large Language Models and Multimod
 - **ICLR 2027** Paper Acceptance
 - **National Scholarship (国家奖学金)**, 2024–2025
 - **Kaggle BirdCLEF+ 2025 Silver Medal** (Rank 91 / 2129, Top 4%, Private AUC 0.951)
-- **Rank 1 / 98** (GPA 3.97 / 4.00), Hebei University of Technology (Project 211)

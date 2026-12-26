@@ -1,67 +1,53 @@
-![Tai Jing — AI Systems, LLM Agents, Efficient Inference](assets/profile-banner.svg)
+<p align="center">
+  <img src="assets/banner.svg" alt="Tai Jing — Efficient LLM Inference, Quantization &amp; Multimodal Systems" width="100%"/>
+</p>
 
-# Hi, I'm Tai Jing · 景泰 👋
+<p align="center">
+  <a href="https://tai-jing.github.io/"><img src="https://img.shields.io/badge/Homepage-tai--jing.github.io-5A1869?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"/></a>
+  <a href="mailto:jingtai0427@gmail.com"><img src="https://img.shields.io/badge/Email-jingtai0427%40gmail.com-2E103B?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/ICLR%202027-Accepted-6B21A8?style=flat-square" alt="ICLR 2027"/>
+  <img src="https://img.shields.io/badge/Kaggle-Silver%20Medal%20(Top%204%25)-4C1D95?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Silver"/>
+</p>
 
-关注 **模型压缩与高效推理、LLM 智能体、硬件感知优化**，也记录技术学习、论文阅读和读书思考。
+### About Me
 
-- 🎓 河北工业大学 **信息与计算科学本科**，2023–2027。
-- 🌱 已获清华大学 **计算机技术硕士推免录取**，计划 **2027 年入学**。
-- 🔬 围绕低比特量化、模型剪枝、多智能体协作与高效模型部署开展研究和实践。
-- 📫 **[jingtai0427@gmail.com](mailto:jingtai0427@gmail.com)** · **[个人网站](https://tai-jing.github.io/)**
+Hi! I'm **Tai Jing (景泰)**, an incoming **M.S. student in Computer Technology at Tsinghua University** (B.S. in Information and Computing Science, Hebei University of Technology — **Rank 1/98, GPA 3.97/4.00**, National Scholarship).
 
-## Research & Projects
-
-| 项目 | 主要方向与工作 | 当前状态 |
-| --- | --- | --- |
-| **GapSQ** | 大语言模型联合剪枝与低比特量化；核心算法、批量评测与硬件推理实验 | ICLR 2027 投稿 · 第二作者 |
-| **MultiAgent-AIOps** | 基于 LangGraph 的智能运维系统；多智能体协作、拓扑感知根因定位、RAG 与 MCP 工具调用 | 项目实践 |
-| **EvoFeat** | 面向网络设备的自动化特征发现；表达式树、进化搜索与硬件感知多目标优化 | IEEE S&P 2027 投稿 · 共同第一作者 |
-| **SoteriaV2** | 面向异构设备的模型生成与动态调度；延迟测试、运行时调度与边端部署 | IEEE TDSC 二审 · 学生第一作者 |
-| **[BirdCLEF+ 2025](https://github.com/Tai-Jing/BirdCLEF-2025)** | 鸟鸣音频识别、模型集成，以及 PyTorch → ONNX → OpenVINO FP16 部署 | Kaggle 银牌 · 全球 91 / 2129 |
-
-> 投稿和在审工作按实际状态展示；清华大学为推免录取、尚未入学。
-
-## Tech & Interests
-
-- **Programming:** Python · C++ · Linux · Git
-- **Deep Learning:** PyTorch · Transformers · Llama / Qwen
-- **LLM Efficiency:** Pruning · Low-bit Quantization · Structured Sparsity · Efficient Inference
-- **Agents:** LangGraph · ReAct · RAG · Tool Calling · Memory · Multi-Agent Workflows · MCP
-- **Deployment:** ONNX · OpenVINO · MNN · vLLM
-- **Research:** AutoML · Neural Architecture Search · Evolutionary Search · Hardware-aware Optimization
-
-## Selected Highlights
-
-- **GPA 3.97 / 4.00**，专业排名 **1 / 98**。
-- **2024–2025 学年国家奖学金**。
-- **中国国际大学生创新大赛国家级金奖**，2025。
-- **全国大学生数学建模竞赛省级一等奖**，队长，2025。
-- **Kaggle BirdCLEF+ 2025 银牌**，全球 91 / 2129，Private AUC 0.951。
-
-## Learning in Public
-
-我希望把论文中的方法、实验中的发现和工程中的问题，沉淀成可以回看、复现与交流的笔记。
-
-欢迎交流模型压缩、高效推理与 LLM 智能体相关的研究和实践。
-
-<details>
-<summary><b>GitHub Activity & Coding Stats</b></summary>
-
-<br />
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Tai-Jing&show_icons=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tai-Jing&layout=compact&hide_border=true)
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Tai-Jing&theme=github-compact&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Tai-Jing&hide_border=true)
-![GitHub activity](https://github-immortality.vercel.app/api?username=Tai-Jing)
-
-![Visitors](https://visitor-badge.glitch.me/badge?page_id=Tai-Jing&left_color=green&right_color=red)
-![LeetCode](https://stats.justsong.cn/api/leetcode?username=Tai-Jing&cn=true)
-
-</details>
+My research and engineering focus on **making Large Language Models and Multimodal LLMs faster, leaner, and deployable across heterogeneous hardware** — spanning post-training quantization & structured sparsity, inference engine kernel optimization (`vLLM`, `CUDA/Triton`, **Huawei Ascend 910B NPU**), post-training distillation, and leak-free large-scale evaluation pipelines.
 
 ---
 
-*Stay curious. Build, read, and keep exploring.* ∞
+### Accepted Publication
+
+- **ICLR 2027** (Accepted) — **GapSQ: Closing the Pruning-Induced Gap for Joint Sparsification and Quantization of LLMs**
+  - Identifies the post-pruning *Dead Zone* around zero that wastes low-bit quantization levels, and introduces a training-free, plug-in group-wise inward shifting method compatible with `SparseGPT`, `Wanda`, and `OBR`.
+  - Improves Llama 3-8B (50% sparsity + 3-bit) zero-shot average accuracy from **57.2% → 62.5%** and reduces WikiText-2 PPL from **30.52 → 11.72** over `SparseGPT+GPTQ`, with **3.48×** A100 kernel speedup via `Sparse-Marlin` and **369.17 → 207.49 ms** GH200 end-to-end latency in `vLLM`.
+
+---
+
+### Open-Source Projects & Engineering Benchmarks
+
+| Repository | Focus | Highlights |
+| :--- | :--- | :--- |
+| [**Ascend910B-vLLM-Benchmark**](https://github.com/Tai-Jing/Ascend910B-vLLM-Benchmark) | Domestic NPU Inference & Profiling | Full precision alignment (`100%` Top-1/Top-5 match, `0.0082` logprob diff), `ACLGraph` **3.50× TPOT speedup** & **1,178.5 tok/s** throughput, `torch_npu.profiler` (`MatMulV2 76.1%`), and GapSQ 2:4 sparse-quantization validation on **Huawei Ascend 910B3** (`CANN 9.2` + `vLLM-Ascend`). |
+| [**llm-batch-eval-kit**](https://github.com/Tai-Jing/llm-batch-eval-kit) | Automated Evaluation & Data Engineering | Multi-GPU sharded batch inference with atomic JSONL checkpoint/resume, `pixel_sha256` leak-free dataset deduplication, paired bootstrap CI, and automatic Markdown/LaTeX ablation table aggregation. |
+| [**llmquant**](https://github.com/Tai-Jing/llmquant) | Low-bit LLM Quantization Lab | Post-training quantization & residual analysis experiments across 1–4 bit regimes (`BiLLM`, `GPTQ`, rotation/smoothing, `Qwen3-8B` perplexity & bit-stats analysis). |
+| [**BirdCLEF-2025**](https://github.com/Tai-Jing/BirdCLEF-2025) | Bioacoustic Audio & Edge Deployment | **Kaggle Silver Medal (91 / 2129, Top 4%, Private AUC 0.951)** — 206-class audio modeling, multi-backbone Mel-Spectrogram ensemble, and `PyTorch → ONNX → OpenVINO` FP16 deployment. |
+| [**Tai-Jing.github.io**](https://github.com/Tai-Jing/Tai-Jing.github.io) | Personal Academic Homepage | Bilingual (`EN / 中文`), dark/light single-page portfolio with interactive Ascend 910B3 benchmark charts and publication previews. |
+
+---
+
+### Technical Stack
+
+- **Inference Systems & Hardware:** `vLLM` (custom quantization layers), `CUDA / Triton`, `Sparse-Marlin` (INT4 & 2:4 sparsity), **Huawei Ascend 910B** (`CANN`, `torch_npu`, `vLLM-Ascend`, `ACLGraph`, `torch_npu.profiler`), `ONNX`, `OpenVINO`, `MNN`
+- **Model Compression & Post-Training:** `GapSQ`, `GPTQ`, `AWQ`, `SparseGPT`, `Wanda`, `DeepSpeed (ZeRO-2/3)`, `Accelerate`, `LoRA`, `On-Policy Self-Distillation (OPD)`, `BF16`, `Gradient Checkpointing`, `FlashAttention-2`
+- **Evaluation & Engineering:** `lm-evaluation-harness`, `VLMEvalKit`, multi-GPU sharded batch inference, leak-free splitting & statistical auditing, `Python`, `PyTorch`, `Transformers`, `C++`, `Linux`
+
+---
+
+### Honors & Highlights
+
+- **ICLR 2027** Paper Acceptance
+- **National Scholarship (国家奖学金)**, 2024–2025
+- **Kaggle BirdCLEF+ 2025 Silver Medal** (Rank 91 / 2129, Top 4%, Private AUC 0.951)
+- **Rank 1 / 98** (GPA 3.97 / 4.00), Hebei University of Technology (Project 211)

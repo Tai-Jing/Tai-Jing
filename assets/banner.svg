@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E0B26"/>
+      <stop offset="55%" stop-color="#431352"/>
+      <stop offset="100%" stop-color="#5A1869"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#E9D5FF" opacity="0.22"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#grid)"/>
+  <!-- Subtle sparse quantization motif on right -->
+  <g transform="translate(860, 42)" opacity="0.88">
+    <rect x="0" y="0" width="280" height="156" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#D8B4FE" stroke-opacity="0.28"/>
+    <text x="18" y="28" fill="#E9D5FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.2">EFFICIENT LLM · 2:4 SPARSE + INT4</text>
+    <g transform="translate(18, 44)">
+      <rect x="0" y="0" width="26" height="16" rx="3" fill="#C084FC"/>
+      <rect x="34" y="0" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="68" y="0" width="26" height="16" rx="3" fill="#A855F7"/>
+      <rect x="102" y="0" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="148" y="0" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="182" y="0" width="26" height="16" rx="3" fill="#E9D5FF"/>
+      <rect x="216" y="0" width="26" height="16" rx="3" fill="#C084FC"/>
+
+      <rect x="0" y="26" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="34" y="26" width="26" height="16" rx="3" fill="#E9D5FF"/>
+      <rect x="68" y="26" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="102" y="26" width="26" height="16" rx="3" fill="#C084FC"/>
+      <rect x="148" y="26" width="26" height="16" rx="3" fill="#A855F7"/>
+      <rect x="182" y="26" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="216" y="26" width="26" height="16" rx="3" fill="#E9D5FF"/>
+
+      <rect x="0" y="52" width="26" height="16" rx="3" fill="#A855F7"/>
+      <rect x="34" y="52" width="26" height="16" rx="3" fill="#C084FC"/>
+      <rect x="68" y="52" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="102" y="52" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+      <rect x="148" y="52" width="26" height="16" rx="3" fill="#E9D5FF"/>
+      <rect x="182" y="52" width="26" height="16" rx="3" fill="#C084FC"/>
+      <rect x="216" y="52" width="26" height="16" rx="3" fill="#FFFFFF" fill-opacity="0.12"/>
+    </g>
+    <text x="18" y="138" fill="#F3E8FF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">A100 3.48× · Ascend 910B 3.50× · ICLR 2027</text>
+  </g>
+  <text x="56" y="96" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" letter-spacing="0.5">Tai Jing · 景泰</text>
+  <text x="56" y="138" fill="#E9D5FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="500">M.S. in Computer Technology, Tsinghua University</text>
+  <text x="56" y="174" fill="#D8B4FE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">LLM Quantization &amp; Sparsity  ·  Inference Systems (vLLM / CUDA / Ascend NPU)  ·  Multimodal Efficiency</text>
+  <line x1="56" y1="196" x2="780" y2="196" stroke="#C084FC" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="56" y="218" fill="#F3E8FF" opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">ICLR 2027 (Accepted)  |  Kaggle BirdCLEF+ 2025 Silver Medal  |  tai-jing.github.io</text>
+</svg>

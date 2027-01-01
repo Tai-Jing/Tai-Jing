@@ -1,17 +1,6 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Tai Jing — Efficient LLM Inference, Quantization &amp; Multimodal Systems" width="100%"/>
-</p>
-
-<p align="center">
-  <a href="https://tai-jing.github.io/"><img src="https://img.shields.io/badge/Homepage-tai--jing.github.io-5A1869?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"/></a>
-  <a href="mailto:jingtai0427@gmail.com"><img src="https://img.shields.io/badge/Email-jingtai0427%40gmail.com-2E103B?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/ICLR%202027-Accepted-6B21A8?style=flat-square" alt="ICLR 2027"/>
-  <img src="https://img.shields.io/badge/Kaggle-Silver%20Medal%20(Top%204%25)-4C1D95?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Silver"/>
-</p>
-
 ### About Me
 
-Hi! I'm **Tai Jing (景泰)**, an incoming **M.S. student in Computer Technology at Tsinghua University**.
+Hi! I'm **Tai Jing (景泰)**, an incoming **M.S. student in Computer Technology at Tsinghua University** ([jingtai0427@gmail.com](mailto:jingtai0427@gmail.com)).
 
 My research and engineering focus on **making Large Language Models and Multimodal LLMs faster, leaner, and deployable across heterogeneous hardware** — spanning post-training quantization & structured sparsity, inference engine kernel optimization (`vLLM`, `CUDA/Triton`, **Huawei Ascend 910B NPU**), post-training distillation, and leak-free large-scale evaluation pipelines.
 
@@ -33,7 +22,6 @@ My research and engineering focus on **making Large Language Models and Multimod
 | [**llm-batch-eval-kit**](https://github.com/Tai-Jing/llm-batch-eval-kit) | Automated Evaluation & Data Engineering | Multi-GPU sharded batch inference with atomic JSONL checkpoint/resume, `pixel_sha256` leak-free dataset deduplication, paired bootstrap CI, and automatic Markdown/LaTeX ablation table aggregation. |
 | [**llmquant**](https://github.com/Tai-Jing/llmquant) | Low-bit LLM Quantization Lab | Post-training quantization & residual analysis experiments across 1–4 bit regimes (`BiLLM`, `GPTQ`, rotation/smoothing, `Qwen3-8B` perplexity & bit-stats analysis). |
 | [**BirdCLEF-2025**](https://github.com/Tai-Jing/BirdCLEF-2025) | Bioacoustic Audio & Edge Deployment | **Kaggle Silver Medal (91 / 2129, Top 4%, Private AUC 0.951)** — 206-class audio modeling, multi-backbone Mel-Spectrogram ensemble, and `PyTorch → ONNX → OpenVINO` FP16 deployment. |
-| [**Tai-Jing.github.io**](https://github.com/Tai-Jing/Tai-Jing.github.io) | Personal Academic Homepage | Bilingual (`EN / 中文`), dark/light single-page portfolio with interactive Ascend 910B3 benchmark charts and publication previews. |
 
 ---
 
